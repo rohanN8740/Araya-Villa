@@ -1,0 +1,29 @@
+header.site-header{
+  position:fixed;
+  inset:0 0 auto;
+  z-index:10;
+  color:#f7f5ef;
+  background:transparent;
+  transition:background-color .25s ease,color .25s ease,box-shadow .25s ease;
+}
+
+header.site-header.site-header--solid{
+  color:#263c33;
+  background:#fff;
+  box-shadow:0 2px 14px #17291f1a;
+}
+
+header.site-header a{color:inherit}
+header.site-header a.button{color:#fff}
+
+section[id]{scroll-margin-top:96px}
+.modal{z-index:20}
+
+@media(max-width:720px){
+  header.site-header{height:70px;padding:0 4%}
+  .hero{padding-top:110px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  header.site-header{transition:none}
+}

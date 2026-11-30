@@ -1,0 +1,1 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {nights} from './dates.mjs';test('checkout is exclusive',()=>assert.deepEqual(nights('2027-01-01','2027-01-03'),['2027-01-01','2027-01-02']));test('reject invalid ranges',()=>{assert.throws(()=>nights('2027-02-30','2027-03-04'));assert.throws(()=>nights('2027-01-03','2027-01-01'))});

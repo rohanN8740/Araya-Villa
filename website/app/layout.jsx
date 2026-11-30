@@ -1,0 +1,1 @@
+import './style.css';import './navbar.css';export const metadata={title:'Araya | 6BHK Luxe Villa in Panchgani – Private Pool Villa',description:'Araya is a 6BHK private pool villa in Bhose, Panchgani, with a mini theatre and game room. Book your stay on WhatsApp.'};export default function Layout({children}){return <html lang="en"><body>{children}</body></html>}

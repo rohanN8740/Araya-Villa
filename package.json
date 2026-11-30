@@ -1,0 +1,17 @@
+{
+  "name": "araya-villa",
+  "private": true,
+  "workspaces": [
+    "website",
+    "admin",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev -w backend\" \"npm run dev -w website\" \"npm run dev -w admin\"",
+    "build": "npm run build -w website && npm run build -w admin",
+    "test": "npm run test -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

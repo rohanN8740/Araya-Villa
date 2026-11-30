@@ -1,0 +1,1 @@
+import './style.css';import './calendar.css';import './billing.css';export const metadata={title:'Araya Villa | Management',robots:{index:false,follow:false},description:'Manage bookings and operations for Araya Villa, a 6BHK private pool villa in Panchgani.'};export default function Layout({children}){return <html lang="en"><body>{children}</body></html>}
