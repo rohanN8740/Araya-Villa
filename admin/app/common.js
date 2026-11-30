@@ -1,4 +1,4 @@
-export const API=process.env.NEXT_PUBLIC_API_URL||'http://localhost:4000';
+export const API='/api/backend';
 export const defaults={
   headline:'6BHK Luxe Villa in Panchgani',
   description:'Enjoy the entire private villa in Bhose, Panchgani, with a private pool, mini theatre and game room. Close to Table Land, Mapro Garden and Mahabaleshwar.',
